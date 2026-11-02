@@ -39,6 +39,21 @@
       "source": "/over-mij.html",
       "destination": "/over-mij",
       "permanent": true
+    },
+    {
+      "source": "/ondernemerscoach-apeldoorn.html",
+      "destination": "/ondernemerscoach-apeldoorn",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/#contact",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -61,6 +76,10 @@
     {
       "source": "/over-mij",
       "destination": "/over-mij.html"
+    },
+    {
+      "source": "/ondernemerscoach-apeldoorn",
+      "destination": "/ondernemerscoach-apeldoorn.html"
     }
   ]
 }

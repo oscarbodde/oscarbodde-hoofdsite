@@ -525,3 +525,18 @@
 
   .hero h1 .hl-line{display:block;}
   .hero h1 .hl-accent{display:inline-block;background:linear-gradient(transparent 60%,var(--lime) 60%);padding-right:6px;margin-top:2px;}
+
+  .recognize-plain.one{grid-template-columns:1fr;}
+  .quotes{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:40px 0 8px;}
+  .quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:var(--radius);padding:26px 28px;margin:0;}
+  .quote blockquote{font-size:16px;line-height:1.65;color:var(--ink);margin:0 0 16px;}
+  .quote figcaption{font-size:13px;color:var(--ink-soft);font-weight:500;}
+  .proof{margin-top:26px;font-size:18px;color:var(--forest);}
+  .faq details{border-bottom:1px solid var(--line);padding:16px 0;}
+  .faq summary{cursor:pointer;font-family:'Inter',sans-serif;font-weight:600;font-size:18px;color:var(--forest);list-style:none;position:relative;padding-right:32px;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";position:absolute;right:0;top:-2px;font-size:26px;font-weight:400;color:var(--forest);}
+  .faq details[open] summary::after{content:"\2212";}
+  .faq details p{margin-top:12px;max-width:640px;}
+  @media(max-width:860px){.quotes{grid-template-columns:1fr;}}
+  img.coach-photo{aspect-ratio:4/3;object-fit:cover;object-position:50% 35%;height:auto;}
