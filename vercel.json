@@ -54,6 +54,11 @@
       "source": "/contact/",
       "destination": "/#contact",
       "permanent": true
+    },
+    {
+      "source": "/teamontwikkeling-apeldoorn.html",
+      "destination": "/teamontwikkeling-apeldoorn",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -80,6 +85,10 @@
     {
       "source": "/ondernemerscoach-apeldoorn",
       "destination": "/ondernemerscoach-apeldoorn.html"
+    },
+    {
+      "source": "/teamontwikkeling-apeldoorn",
+      "destination": "/teamontwikkeling-apeldoorn.html"
     }
   ]
 }
